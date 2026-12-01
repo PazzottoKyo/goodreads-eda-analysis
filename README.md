@@ -19,7 +19,7 @@ Este projeto realiza uma análise exploratória de dados (EDA) sobre um conjunto
 - [Visualizações](#visualizações)
 - [Limitações](#limitações)
 - [Como executar o projeto](#como-executar-o-projeto)
-- [Produção científica (em andamento)](#produção-científica-em-andamento)
+- [Produção científica](#produção-científica)
 ---
  
 ## Objetivos da análise
@@ -70,6 +70,7 @@ goodreads-eda-analysis/
 │   ├── 05_mapa_calor_correlacao.png
 │   └── 06_top_livros_autores.png
 │
+├── article_goodreads.pdf                       # Artigo científico (versão final)
 └── README.md                                   # Documentação do projeto
 ```
  
@@ -201,6 +202,6 @@ jupyter notebook 01_exploratory_data_analysis.ipynb
  
 ---
  
-## Produção científica (em andamento)
- 
-Os resultados estatísticos e visuais consolidados neste repositório servem de base empírica para a redação de um artigo científico em LaTeX (Overleaf), atualmente em fase de elaboração. Assim que concluído, o manuscrito final será disponibilizado diretamente neste repositório.
+## Produção científica
+
+O artigo científico elaborado a partir desta análise está disponível em [`article_goodreads.pdf`](article_goodreads.pdf).
